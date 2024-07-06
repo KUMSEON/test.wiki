@@ -1,7 +1,7 @@
 # 
 # 📚 Project Rules
 <details>
-<summary> Conventions</summary>
+<summary> 🟢Conventions</summary>
 <div markdown="1">
 [[branch convention]]
 </div>
@@ -25,3 +25,4 @@
 <h1>하이</h1>
   <ul>
     <li><a href="https://github.com/KUMSEON/test/wiki/1234#1">냥</a></li>
+
