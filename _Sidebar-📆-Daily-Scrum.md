@@ -12,7 +12,7 @@
 <details>
 <summary>날짜</summary>
 <div markdown="1">
--[[2024.07.08|2024.07.08]]
+-[2024.07.08]:https://github.com/KUMSEON/test.wiki.git
 
 <summary>날짜</summary>
 <div markdown="1">
