@@ -1,6 +1,6 @@
 <details>
 <summary>📆 Daily Scrum</summary>
 <div markdown="1">
--[[20240708|20240708]]
+-[[2024.07.08|2024.07.08]]
 </div>
 </details>
