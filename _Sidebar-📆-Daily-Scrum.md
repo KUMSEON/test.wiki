@@ -1,12 +1,6 @@
-# 대제목
-
-## 중e제목스
-
 <details>
-<summary>제목</summary>
+<summary>📆 Daily Scrum</summary>
 <div markdown="1">
-[[1|1]]
-
-- [[2|2]]
+-[[20240708|20240708]]
 </div>
 </details>
