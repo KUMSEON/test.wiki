@@ -1,3 +1,4 @@
+# 📆 Daily Scrum
 <details>
 <summary>📆 Daily Scrum</summary>
 <div markdown="1">
