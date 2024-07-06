@@ -1,8 +1,8 @@
 # 📚 Project Rules
 <details>
-<summary>날짜</summary>
+<summary> Conventions</summary>
 <div markdown="1">
--[[2024.07.08|2024.07.08]]
+-[[branch convention]]
 </div>
 </details>
 
