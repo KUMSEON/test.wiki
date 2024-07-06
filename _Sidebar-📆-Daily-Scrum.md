@@ -5,8 +5,8 @@
 <details>
 <summary>제목</summary>
 <div markdown="1">
-h
+[[1|1]]
 </div>
 </details>
 
-- [[1|1]]
+- [[2|2]]
