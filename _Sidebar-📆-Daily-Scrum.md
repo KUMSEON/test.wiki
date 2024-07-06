@@ -1,12 +1,12 @@
 
 
 <h1>하이</h1>
-  <detail>
+  <details>
     <summary>🟢Conventions</summary>
     <ul>
       <li><a href="https://github.com/KUMSEON/test/wiki/1234#1">냥</a></li>
     </ul>
-  </detail>
+  </details>
 
 # 📚 Project Rules
 <details>
